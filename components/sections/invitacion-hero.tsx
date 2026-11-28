@@ -65,11 +65,11 @@ export default function InvitacionHero() {
       <Ubicacion />
       <Itinerario />
       <div className="relative z-10 flex w-full flex-col items-center gap-6 px-6 py-16 text-center">
+        <Regalo className="h-24 w-auto text-primary/40 sm:h-28" />
         <p className="max-w-xl font-serif text-base leading-relaxed text-foreground/75 italic sm:text-lg">
           Tu presencia es nuestro mejor regalo. Si deseas hacernos un detalle,
           será recibido con mucho cariño.
         </p>
-        <Regalo className="h-24 w-auto text-primary/40 sm:h-28" />
       </div>
       <ConfirmarAsistencia />
     </>

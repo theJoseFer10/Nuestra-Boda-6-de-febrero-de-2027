@@ -66,8 +66,11 @@ export default function Ubicacion() {
                   Después de la ceremonia te esperamos en el salón
                 </p>
                 <h3 className="titulo-victoriano mt-3 font-serif text-2xl text-foreground italic sm:text-3xl md:text-4xl">
-                  Salón Rodríguez para celebrar con nosotros
+                  Salón Rodríguez
                 </h3>
+                <p className="font-sans text-[0.62rem] uppercase tracking-[0.35em] text-primary">
+                  para celebrar con nosotros
+                </p>
                 <p className="mt-3 font-sans text-base text-muted-foreground sm:text-lg">
                   Atotonilco el Bajo, Jalisco
                 </p>
