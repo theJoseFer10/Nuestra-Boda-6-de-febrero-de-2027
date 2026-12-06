@@ -1,6 +1,6 @@
 "use client"
 
-import { DivisorVictoriano, EsquinasRombo, OrnementoFlores } from "./ornamentos"
+import { EsquinasRombo, OrnementoFlores } from "./ornamentos"
 
 const EVENTOS = [
   { orden: 1, titulo: "Ceremonia", hora: "3:00 PM" },

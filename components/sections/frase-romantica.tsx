@@ -65,7 +65,7 @@ export default function FraseRomantica() {
         <div className="marco-victoriano relative border-2 border-primary/50 bg-background p-2 shadow-xl">
           <div className="border border-secondary/70 p-1.5">
             <Image
-              src="/manos.jpg"
+              src="/foto1.jpeg"
               alt="Manos"
               width={566}
               height={350}
@@ -118,6 +118,22 @@ export default function FraseRomantica() {
           <li>Jesús García Polanco</li>
         </ul>
       </div>
+      <figure className="relative mt-10 w-full max-w-md">
+        <div className="marco-victoriano relative border-2 border-primary/50 bg-background p-2 shadow-xl">
+          <div className="border border-secondary/70 p-1.5">
+            <Image
+              src="/foto2.jpeg"
+              alt="Manos"
+              width={566}
+              height={350}
+              sizes="(max-width: 768px) 100vw, 28rem"
+              className="h-auto w-full object-cover [filter:sepia(0.16)_saturate(0.98)]"
+            />
+          </div>
+          <EsquinasRombo />
+        </div>
+      </figure>
+
     </header>
   )
 }

@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react"
 import { Pause, Play } from "lucide-react"
 
 const VIDEO_ID = "pBTp2RWxq-s"
-const FOTO_ANIMATION = "foto-desvanecer"
+const SOBRE_ANIMATION = "sobre-revelar"
 
 export default function Reproductor() {
   const iframeRef = useRef<HTMLIFrameElement>(null)
@@ -14,9 +14,9 @@ export default function Reproductor() {
   const [estaSonando, setEstaSonando] = useState(false)
 
   useEffect(() => {
-    const foto = document.querySelector<HTMLElement>(".animar-foto")
+    const sobre = document.querySelector<HTMLElement>(".animar-sobre")
     const iframe = iframeRef.current
-    if (!foto || !iframe) return
+    if (!sobre || !iframe) return
 
     let animationFinished = false
     let iframeReady = false
@@ -54,7 +54,7 @@ export default function Reproductor() {
     detenerGestoRef.current = removeGestureListeners
 
     const handleAnimationEnd = (event: AnimationEvent) => {
-      if (event.animationName !== FOTO_ANIMATION) return
+      if (event.animationName !== SOBRE_ANIMATION) return
       animationFinished = true
       tryPlay()
 
@@ -79,7 +79,7 @@ export default function Reproductor() {
     }
 
     iframe.addEventListener("load", handleLoad)
-    foto.addEventListener("animationend", handleAnimationEnd)
+    sobre.addEventListener("animationend", handleAnimationEnd)
     window.addEventListener("message", handleMessage)
 
     if (iframe.contentDocument?.readyState === "complete") {
@@ -88,7 +88,7 @@ export default function Reproductor() {
 
     return () => {
       iframe.removeEventListener("load", handleLoad)
-      foto.removeEventListener("animationend", handleAnimationEnd)
+      sobre.removeEventListener("animationend", handleAnimationEnd)
       window.removeEventListener("message", handleMessage)
       removeGestureFallback()
       enviarComandoRef.current = () => {}
