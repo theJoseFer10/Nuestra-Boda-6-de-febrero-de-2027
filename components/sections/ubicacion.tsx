@@ -22,15 +22,11 @@ export default function Ubicacion() {
           ¿Dónde y cuándo?
         </h2>
         <DivisorVictoriano className="mt-6 max-w-xs" />
-        {/*
           <div className="mt-7 flex items-center gap-4">
-            <span aria-hidden className="h-px w-12 bg-border sm:w-16" />
-            <span className="font-sans text-[0.68rem] uppercase tracking-[0.35em] text-muted-foreground sm:text-xs">
-              06 · 02 · 2027
-            </span>
-            <span aria-hidden className="h-px w-12 bg-border sm:w-16" />
+          {/* <span aria-hidden className="h-px w-12 bg-border sm:w-16" /> */}
+          <DivisorVictoriano className="mt-7 max-w-2xl" label="06 · 02 · 2027" />
+          {/* <span aria-hidden className="h-px w-12 bg-border sm:w-16" /> */}
           </div>
-          */}
       </header>
 
       <div className="relative z-10 grid w-full max-w-7xl gap-12 lg:grid-cols-2 lg:gap-16">
@@ -46,7 +42,7 @@ export default function Ubicacion() {
                   Parroquia de Cristo Rey
                 </h3>
                 <p className="mt-3 font-sans text-base text-muted-foreground sm:text-lg">
-                  Estipac, Jalisco
+                  Estipac, Jalisco - 3:00 PM
                 </p>
                 <a href="https://maps.app.goo.gl/iGvn9HXjcD9YAvhLA" target="_blank" className="mt-3 font-sans text-base text-muted-foreground sm:text-lg">
                   Ubicación
@@ -63,7 +59,7 @@ export default function Ubicacion() {
               <div className="flex flex-col items-center text-center">
                 <SalonEventos className="mb-4 h-24 w-auto text-primary/40 sm:h-28" />
                 <p className="font-sans text-[0.62rem] uppercase tracking-[0.35em] text-primary">
-                  Después de la ceremonia te esperamos en el salón
+                  Después de la ceremonia te esperamos en el
                 </p>
                 <h3 className="titulo-victoriano mt-3 font-serif text-2xl text-foreground italic sm:text-3xl md:text-4xl">
                   Salón Rodríguez
@@ -72,7 +68,7 @@ export default function Ubicacion() {
                   para celebrar con nosotros
                 </p>
                 <p className="mt-3 font-sans text-base text-muted-foreground sm:text-lg">
-                  Atotonilco el Bajo, Jalisco
+                  Atotonilco el Bajo, Jalisco - 5:00 PM
                 </p>
                 <a href="https://maps.app.goo.gl/T9YgK8wuB76mSv2p7" target="_blank" className="mt-3 font-sans text-base text-muted-foreground sm:text-lg">
                   Ubicación

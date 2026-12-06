@@ -31,7 +31,7 @@ export default function InvitacionHero() {
 
           <div className="flex flex-col items-center gap-6">
             <OrnementoFlores className="h-12 w-28 opacity-80 sm:h-14 sm:w-36" />
-            <DivisorVictoriano className="mt-7 max-w-xs" label="06 · 02 · 2027" />
+            <DivisorVictoriano className="mt-7 max-w-2xl" label="06 · 02 · 2027" />
             <div className="flex flex-col items-center gap-3">
               <p className="font-sans text-xs uppercase tracking-[0.4em] text-primary sm:text-sm">
                 ¡Nos casamos en!

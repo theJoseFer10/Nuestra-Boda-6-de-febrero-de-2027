@@ -563,17 +563,17 @@ export function DivisorVictoriano({
   return (
     <div
       aria-hidden={label ? undefined : true}
-      className={cn("flex w-full items-center gap-3", className)}
+      className={cn("flex w-full items-center gap-4", className)}
     >
-      <span className="h-px flex-1 bg-gradient-to-r from-transparent via-border to-border" />
+      <span className="h-0.5 flex-1 bg-gradient-to-r from-transparent via-border to-primary/70" />
       {label ? (
-        <span className="whitespace-nowrap font-sans text-[0.68rem] uppercase tracking-[0.35em] text-muted-foreground sm:text-xs">
+        <span className="whitespace-nowrap font-sans text-base font-medium uppercase tracking-[0.4em] text-primary sm:text-lg">
           {label}
         </span>
       ) : (
-        <Floron className="size-4 shrink-0 text-primary/70" />
+        <Floron className="size-6 shrink-0 text-primary" />
       )}
-      <span className="h-px flex-1 bg-gradient-to-l from-transparent via-border to-border" />
+      <span className="h-0.5 flex-1 bg-gradient-to-l from-transparent via-border to-primary/70" />
     </div>
   )
 }

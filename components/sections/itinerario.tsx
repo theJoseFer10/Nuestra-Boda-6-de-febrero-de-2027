@@ -3,11 +3,12 @@
 import { DivisorVictoriano, EsquinasRombo, OrnementoFlores } from "./ornamentos"
 
 const EVENTOS = [
-  { titulo: "Ceremonia", hora: "3:00 PM" },
-  { titulo: "Recepción", hora: "5:00 PM" },
-  { titulo: "Cena", hora: "7:00 PM" },
-  { titulo: "Vals de novios", hora: "8:00 - 9:00 PM" },
-  { titulo: "Música en vivo", hora: "9:00 - 11:00 PM" },
+  { orden: 1, titulo: "Ceremonia", hora: "3:00 PM" },
+  { orden: 2, titulo: "Recepción", hora: "5:00 PM" },
+  { orden: 3, titulo: "Música en vivo", hora: "6:00 - 8:00 PM" },
+  { orden: 4, titulo: "Cena", hora: "7:00 PM" },
+  { orden: 5, titulo: "Vals de novios", hora: "8:00 - 9:00 PM" },
+  { orden: 6, titulo: "Música en vivo", hora: "9:00 - 11:00 PM" },
 ]
 
 export default function Itinerario() {
@@ -21,7 +22,7 @@ export default function Itinerario() {
         <h2 className="titulo-victoriano mt-4 font-serif text-4xl leading-snug text-foreground italic sm:text-5xl md:text-6xl">
           Itinerario
         </h2>
-        <DivisorVictoriano className="mt-7 max-w-xs" label="06 · 02 · 2027" />
+        {/* <DivisorVictoriano className="mt-7 max-w-xs" label="06 · 02 · 2027" /> */ }
       </header>
 
       <div className="relative z-10 w-full max-w-3xl">
@@ -30,7 +31,7 @@ export default function Itinerario() {
             <ol className="relative mx-auto flex max-w-xl flex-col">
               {EVENTOS.map((evento, indice) => (
                 <li
-                  key={evento.titulo}
+                  key={evento.orden}
                   className="group relative flex gap-5 pb-9 last:pb-0 sm:gap-7"
                 >
                   {indice < EVENTOS.length - 1 && (
