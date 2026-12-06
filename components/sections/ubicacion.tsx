@@ -44,7 +44,7 @@ export default function Ubicacion() {
                 <p className="mt-3 font-sans text-base text-muted-foreground sm:text-lg">
                   Estipac, Jalisco - 3:00 PM
                 </p>
-                <a href="https://maps.app.goo.gl/iGvn9HXjcD9YAvhLA" target="_blank" className="mt-3 font-sans text-base text-muted-foreground sm:text-lg">
+                <a href="https://maps.app.goo.gl/iGvn9HXjcD9YAvhLA" target="_blank" className="underline mt-3 font-sans text-base text-muted-foreground sm:text-lg">
                   Ubicación
                 </a>
               </div>
@@ -70,7 +70,7 @@ export default function Ubicacion() {
                 <p className="mt-3 font-sans text-base text-muted-foreground sm:text-lg">
                   Atotonilco el Bajo, Jalisco - 5:00 PM
                 </p>
-                <a href="https://maps.app.goo.gl/T9YgK8wuB76mSv2p7" target="_blank" className="mt-3 font-sans text-base text-muted-foreground sm:text-lg">
+                <a href="https://maps.app.goo.gl/T9YgK8wuB76mSv2p7" target="_blank" className="underline widt hmt-3 font-sans text-base text-muted-foreground sm:text-lg">
                   Ubicación
                 </a>
               </div>

@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react"
 import { Pause, Play } from "lucide-react"
+import { Colibri } from "./ornamentos"
 
 const VIDEO_ID = "pBTp2RWxq-s"
 const SOBRE_ANIMATION = "sobre-revelar"
@@ -116,6 +117,13 @@ export default function Reproductor() {
       >
         {estaSonando ? <Pause className="size-5 fill-current" /> : <Play className="size-5 fill-current" />}
       </button>
+
+      <div
+        aria-hidden
+        className="colibri-flotar pointer-events-none fixed right-24 bottom-4 z-40"
+      >
+        <Colibri className="h-16 w-auto text-primary/70" />
+      </div>
 
       <div
         aria-hidden

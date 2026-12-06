@@ -197,6 +197,76 @@ export function SiluetaNovio({ className }: { className?: string }) {
   )
 }
 
+export function Colibri({ className }: { className?: string }) {
+  return (
+    <svg
+      aria-hidden
+      viewBox="0 0 120 100"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth={1.1}
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      className={cn("text-primary", className)}
+    >
+      {/* Cola */}
+      <g strokeOpacity={0.55}>
+        <path d="M30 64C20 62 11 63 4 68" />
+        <path d="M31 66C22 69 14 74 9 81" />
+        <path d="M33 68C27 75 22 83 20 92" />
+      </g>
+
+      {/* Cuerpo */}
+      <path
+        d="M86 40c4 4 6 10 3 16-3 7-10 12-19 16-9 4-20 6-28 3-8-3-12-8-12-13 8 2 16 2 23-2 8-5 14-12 21-16 4-2 8-4 12-4Z"
+        fill="currentColor"
+        fillOpacity={0.08}
+        strokeOpacity={0.85}
+      />
+
+      {/* Pecho y garganta */}
+      <path d="M70 58c5-1 9-3 12-6M66 63c6-1 11-3 15-6" strokeOpacity={0.45} />
+
+      {/* Ojo */}
+      <circle cx="83" cy="47" r="1.3" fill="currentColor" fillOpacity={0.6} stroke="none" />
+
+      {/* Pico */}
+      <path d="M89 45c8-2 15-4 23-6" strokeOpacity={0.85} />
+
+      {/* Ala superior */}
+      <g className="colibri-ala colibri-ala-sup">
+        <path
+          d="M70 49C64 36 53 23 39 15c6 14 12 27 19 37 4-1 8-2 12-3Z"
+          fill="currentColor"
+          fillOpacity={0.07}
+          strokeOpacity={0.8}
+        />
+        <path
+          d="M69 48C61 39 52 31 40 27M67 49C60 43 53 38 45 35"
+          strokeOpacity={0.4}
+        />
+      </g>
+
+      {/* Ala inferior */}
+      <g className="colibri-ala colibri-ala-inf">
+        <path
+          d="M68 52C56 55 43 61 31 71c14-1 26-5 36-12 1-3 1-5 1-7Z"
+          fill="currentColor"
+          fillOpacity={0.07}
+          strokeOpacity={0.8}
+        />
+        <path
+          d="M67 56C57 60 47 65 37 69M66 53C58 55 50 58 42 62"
+          strokeOpacity={0.4}
+        />
+      </g>
+
+      {/* Detalle del lomo */}
+      <path d="M78 45c2 4 2 9 0 13M74 48c1 3 1 6 0 9" strokeOpacity={0.35} />
+    </svg>
+  )
+}
+
 export function Vela({ className }: { className?: string }) {
   return (
     <svg

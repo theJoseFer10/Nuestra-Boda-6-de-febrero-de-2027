@@ -336,6 +336,43 @@
   animation: contenido-revelar 1600ms ease-out 2900ms both;
 }
 
+/* Colibrí junto al botón de música */
+.colibri-ala {
+  transform-box: view-box;
+  transform-origin: 69px 50px;
+}
+
+.colibri-ala-sup {
+  animation: colibri-aleteo 150ms ease-in-out infinite alternate;
+}
+
+.colibri-ala-inf {
+  animation: colibri-aleteo 150ms ease-in-out infinite alternate;
+}
+
+.colibri-flotar {
+  animation: colibri-flotar 3400ms ease-in-out infinite;
+}
+
+@keyframes colibri-aleteo {
+  from {
+    transform: rotate(-26deg);
+  }
+  to {
+    transform: rotate(16deg);
+  }
+}
+
+@keyframes colibri-flotar {
+  0%,
+  100% {
+    transform: translateY(0) rotate(-2deg);
+  }
+  50% {
+    transform: translateY(-6px) rotate(2deg);
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .animar-sobre,
   .animar-contenido {
@@ -344,7 +381,9 @@
   }
 
   .sobre-solapa,
-  .sobre-carta {
+  .sobre-carta,
+  .colibri-ala,
+  .colibri-flotar {
     animation: none;
   }
 }
